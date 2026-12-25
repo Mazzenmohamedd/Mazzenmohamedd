@@ -39,7 +39,7 @@ Averaged over three test sets, the GRU gives the **correct health status 91.5% o
 
 ## Along the way
 
-- **Internship at e& Egypt (Etisalat):** Worked with two teams.
+- **July to September 2026:** Interned at e& Egypt (Etisalat) with two teams
   - **AI:** Built a classifier that sorts Egyptian Arabic call-center transcripts into 27 intents, comparing BERT fine-tuning with few-shot prompting. Also built an OCR pipeline that reads passport details, and explored browser automation with Playwright MCP.
   - **Data Engineering:** Worked with data warehouses, advanced SQL and Tableau, and built ETL/ELT pipelines end to end.
 - **2025 to 2026:** Completed 120+ hours of data analysis and machine learning training at Egypt's National Telecommunication Institute
