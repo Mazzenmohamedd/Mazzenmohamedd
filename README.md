@@ -5,7 +5,7 @@
 
 I'm an AI engineer, studying Artificial Intelligence at Menoufia University (class of 2028). I like finishing the job: raw data in, a working app out. So far that has meant predicting when jet engines will fail, matching photos to ancient Egyptian artifacts, and catching phishing emails. I've also taught Python to 30+ students.
 
-[LinkedIn](https://www.linkedin.com/in/mazen-mohamed-a5a431222) &nbsp;|&nbsp; [Try MaintAI live](https://maintaii.streamlit.app/) &nbsp;|&nbsp; [All repositories](https://github.com/Mazzenmohamedd?tab=repositories)
+[LinkedIn](https://www.linkedin.com/in/mazen-mohamed-a5a431222) &nbsp;|&nbsp; [All repositories](https://github.com/Mazzenmohamedd?tab=repositories)
 
 ## MaintAI: how long until this engine fails?
 
