@@ -1,9 +1,9 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img src="assets/header-light.svg" width="100%" alt="Mazen Mohamed, AI student in Egypt. A star chart whose stars are his projects: MaintAI, Wedjat, Risk Assessment, Optica, StarLens, Library, Phishing Detector and CodeWave.">
+  <img src="assets/header-light.svg" width="100%" alt="Mazen Mohamed, AI engineer in Egypt. A star chart whose stars are his projects: MaintAI, Wedjat, Risk Assessment, Optica, StarLens, Library, Phishing Detector and CodeWave.">
 </picture>
 
-I study Artificial Intelligence at Menoufia University (class of 2028). I like taking a project the whole way: cleaning the data, training and comparing models, then putting the result in an app someone else can open.
+I'm an AI engineer, studying Artificial Intelligence at Menoufia University (class of 2028). I like finishing the job: raw data in, a working app out. So far that has meant predicting when jet engines will fail, matching photos to ancient Egyptian artifacts, and catching phishing emails. I've also taught Python to 30+ students.
 
 [LinkedIn](https://www.linkedin.com/in/mazen-mohamed-a5a431222) &nbsp;|&nbsp; [Try MaintAI live](https://maintaii.streamlit.app/) &nbsp;|&nbsp; [All repositories](https://github.com/Mazzenmohamedd?tab=repositories)
 
@@ -34,11 +34,14 @@ Averaged over three test sets, the GRU gives the **correct health status 91.5% o
 ## Tools I use
 
 **Data and machine learning:** Python, SQL, Pandas, NumPy, Scikit-learn, TensorFlow, PyTorch<br>
-**Apps and dashboards:** Streamlit, FastAPI, Power BI, Excel<br>
+**Apps and dashboards:** Streamlit, FastAPI, Power BI, Tableau, Excel<br>
 **Also:** C++, Git, Linux
 
 ## Along the way
 
+- **Internship at e& Egypt (Etisalat):** Worked with two teams.
+  - **AI:** Built a classifier that sorts Egyptian Arabic call-center transcripts into 27 intents, comparing BERT fine-tuning with few-shot prompting. Also built an OCR pipeline that reads passport details, and explored browser automation with Playwright MCP.
+  - **Data Engineering:** Worked with data warehouses, advanced SQL and Tableau, and built ETL/ELT pipelines end to end.
 - **2025 to 2026:** Completed 120+ hours of data analysis and machine learning training at Egypt's National Telecommunication Institute
 - **2025:** Taught Python, Excel and Arduino to 30+ students at Commune Summer School
 - **2025 to 2026:** Led a B2B partnerships team at AIESEC Egypt
